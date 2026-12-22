@@ -1,4 +1,7 @@
 news:
+  - date: "Dec. 2026"
+    content: '<a href="https://jonghaepark.github.io/c-slerp/" target="_blank" rel="noopener noreferrer"><strong>C-Slerp</strong></a> accepted to <strong>ICLR 2027</strong>.'
+
   - date: "Sep. 2026"
     content: '<a href="https://mu0-wm.github.io/" target="_blank" rel="noopener noreferrer"><strong>μ<sub>0</sub></strong></a> accepted to <strong>CoRL 2026</strong>.'
 

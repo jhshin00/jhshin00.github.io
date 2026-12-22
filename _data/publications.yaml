@@ -1,9 +1,9 @@
 papers:
 
   - title: "[P4] Hyperspherical Contrastive Representations Unlock Planning and Exploration"
-    year: 2026
+    year: 2027
     authors: "Jonghae Park<sup>*</sup>, Sungil Son<sup>*</sup>, <b>Jonghun Shin</b>, Junseo Lee, H. Jin Kim, Benjamin Eysenbach"
-    venue: "Preprint"
+    venue: "ICLR 2027"
     paper_pdf: "https://arxiv.org/abs/2610.20409"
     website: "https://jonghaepark.github.io/c-slerp/"
     code: "https://github.com/jonghaepark/c-slerp"
